@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kodla Akademiya — IT kurslar</title>
+<meta name="description" content="IT kurslar markazi uchun landing sahifa namunasi">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<p class="demo">Namuna loyiha: markaz, narxlar va aloqa ma'lumotlari o'ylab topilgan.</p>
+<header>
+  <a class="logo" href="#">kodla<b>_</b></a>
+  <nav><a href="#kurslar">Kurslar</a><a href="#tartib">O'qish tartibi</a><a href="#savollar">Savollar</a><a class="btn" href="#ariza">Yozilish</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <h1>Birinchi dasturingizni birinchi darsda yozasiz</h1>
+      <p>Kichik guruhlar, haftasiga uch dars va har oy oxirida o'zingiz qilgan bitta tayyor loyiha.</p>
+      <a class="btn" href="#ariza">Bepul sinov darsiga yozilish</a>
+    </div>
+    <pre aria-label="Kod namunasi"><code><i># 1-dars, 40-daqiqa</i>
+ism = input("Ismingiz? ")
+print(f"Salom, {ism}!")
+
+<i>&gt;&gt;&gt; Ismingiz? Madina</i>
+<i>&gt;&gt;&gt; Salom, Madina!</i></code></pre>
+  </section>
+  <section id="kurslar">
+    <h2>Kurslar</h2>
+    <div class="filter" role="group" aria-label="Daraja bo'yicha filtr">
+      <button data-level="all" aria-pressed="true">Hammasi</button>
+      <button data-level="start" aria-pressed="false">Noldan</button>
+      <button data-level="next" aria-pressed="false">Tajribasi borlar</button>
+    </div>
+    <div id="courses"></div>
+  </section>
+  <section id="tartib">
+    <h2>O'qish tartibi</h2>
+    <ol class="steps">
+      <li><h3>Sinov darsi</h3><p>Bir dars bepul. Yo'nalish sizga mosligini shu yerda bilib olasiz.</p></li>
+      <li><h3>Darslar</h3><p>Haftasiga uch marta, ikki soatdan. Nazariya qisqa, vaqtning ko'pi kod yozishga ketadi.</p></li>
+      <li><h3>Oylik loyiha</h3><p>Har oy bitta ishlaydigan loyiha topshirasiz va kodingiz bo'yicha izoh olasiz.</p></li>
+      <li><h3>Yakuniy ish</h3><p>Kurs oxirida GitHub'dagi loyihalaringiz portfolio bo'lib qoladi.</p></li>
+    </ol>
+  </section>
+  <section id="savollar">
+    <h2>Savollar</h2>
+    <details><summary>Dasturlashni umuman bilmayman. Bo'ladimi?</summary><p>Ha. "Noldan" belgisi bor kurslar aynan shunday boshlovchilar uchun.</p></details>
+    <details><summary>Noutbuk kerakmi?</summary><p>Uy vazifasi uchun kerak. Darsda markaz kompyuterlaridan foydalanish mumkin.</p></details>
+    <details><summary>Dars qoldirsam nima bo'ladi?</summary><p>Dars yozuvi va vazifasi guruhga yuboriladi, savollarni keyingi darsdan oldin berasiz.</p></details>
+  </section>
+  <section id="ariza">
+    <h2>Sinov darsiga yozilish</h2>
+    <form id="form" novalidate>
+      <label>Ismingiz<input name="name" autocomplete="name"></label>
+      <label>Telefon<input name="phone" type="tel" autocomplete="tel" placeholder="+998 90 123 45 67"></label>
+      <label>Kurs<select name="course" id="courseSelect"></select></label>
+      <button class="btn">Yozilish</button>
+      <p id="message" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer>Kodla Akademiya, namuna loyiha. Muallif: <a href="https://github.com/Abduaziz2004">Abduaziz Tojiboyev</a></footer>
+<script src="js/courses.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
